@@ -57,10 +57,12 @@
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/gallery.css">
   <link rel="stylesheet" href="css/enquirymodal.css">
+    <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/course.css">
 
 
   <style>
-    .hero__bg {
+    /* .hero__bg {
       position: absolute;
       inset: 0;
       background:
@@ -68,7 +70,7 @@
         url('assets/banner.png');
       background-size: cover;
       background-position: center;
-    }
+    } */
   </style>
 </head>
 
@@ -111,8 +113,9 @@
       </nav>
 
       <div class="header__cta">
-        <button class="btn btn--primary ap_btn" style="padding: 12px 40px; type=" submit"
-          onclick="openEnquiryModal()">Enquiry now</button>
+        <button type="submit" class="btn btn--primary ap_btn" style="padding: 12px 40px;" onclick="openEnquiryModal()">
+          Enquiry now
+        </button>
       </div>
 
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
@@ -142,30 +145,36 @@
 
   <main id="home">
     <section class="hero">
-      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__slider">
+        <div class="slide slide-1 active"></div>
+        <div class="slide slide-2"></div>
+        <div class="slide slide-3"></div>
+        <div class="slide slide-4"></div>
+      </div>
       <div class="wrap hero__inner">
         <div class="hero__copy reveal">
           <!-- <div class="pill">Authorized Admission Consultants</div> -->
-          <h1>PROVEN ADMISSION CONSULTACY</h1>
+          <h1 id="slidingTitle">PROVEN ADMISSION CONSULTACY</h1>
           <div class="course-list">
-            <p>
-              <a href="construction.php">B.TECH (ALL BRANCH)</a> <span class="separator">|</span>
-              <a href="construction.php">MBBS/BDS</a> <span class="separator">|</span>
-              <a href="construction.php">M.D./M.S./MDS</a> <span class="separator">|</span>
-              <a href="construction.php">B.Sc Agriculture</a> <span class="separator">|</span>
-              <a href="construction.php">Veterinary Science</a>
+           <p>
+              <a href="engineering.php">B.TECH (ALL BRANCH)</a> <span class="separator">|</span>
+              <a href="mba_mca.php">MBBS/BDS</a> <span class="separator">|</span>
+              <a href="md.php">M.D./M.S./MDS</a> <span class="separator">|</span>
+              <a href="agriculture.php">B.Sc Agriculture</a> <span class="separator">|</span>
+              <a href="veterinary.php">Veterinary Science</a>
 
-              <a href="construction.php">MBA/MCA</a> <span class="separator">|</span>
-              <a href="construction.php">BBA/BCA</a> <span class="separator">|</span>
-              <a href="construction.php">B.Sc Nursing</a> <span class="separator">|</span>
-              <a href="construction.php">B. PHARMA</a> <span class="separator">|</span>
-              <a href="construction.php">Biotechnology</a> <span class="separator">|</span>
-              <a href="construction.php">BHMS/BAMS</a>
+              <a href="mba_mca.php">MBA/MCA</a> <span class="separator">|</span>
+              <a href="bba_bca.php">BBA/BCA</a> <span class="separator">|</span>
+              <a href="nursing.php">B.Sc Nursing</a> <span class="separator">|</span>
+              <a href="pharma.php">B. PHARMA</a> <span class="separator">|</span>
+              <a href="biotech.php">Biotechnology</a> <span class="separator">|</span>
+              <a href="bhms_bams.php">BHMS/BAMS</a>
             </p>
           </div>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="construction.php">Book Now</a>
-            <a class="btn btn--whatsapp" id="waQuick" href="#">WhatsApp</a>
+            <a class="btn btn--primary" href="#apply">Book Now</a>
+            <a class="btn btn--whatsapp" href="#colleges">Whatsapp</a>
+            <a class="btn btn--ghost" id="exploreBtn" href="#courses" style="display: none; border: 1px solid #fff;">Explore</a>
           </div>
           <div class="trust">
             <div class="trust__item">✅ Course Selection
@@ -1783,8 +1792,6 @@
   <!-- <script src="js/admission_portal.js"></script> -->
 
   <script>
-
-
     // Mobile menu toggle
     const toggle = document.getElementById('navToggle');
     const mobileMenu = document.getElementById('mobileMenu');
@@ -1797,8 +1804,12 @@
     // Scroll reveal
     const els = document.querySelectorAll('.reveal');
     const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
-    }, { threshold: 0.12 });
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('in');
+      });
+    }, {
+      threshold: 0.12
+    });
     els.forEach(el => io.observe(el));
 
     // WhatsApp + Email integration
@@ -1839,10 +1850,16 @@
     // Testimonials slider buttons
     const track = document.getElementById('track');
     document.getElementById('prevBtn').addEventListener('click', () => {
-      track.scrollBy({ left: -380, behavior: "smooth" });
+      track.scrollBy({
+        left: -380,
+        behavior: "smooth"
+      });
     });
     document.getElementById('nextBtn').addEventListener('click', () => {
-      track.scrollBy({ left: 380, behavior: "smooth" });
+      track.scrollBy({
+        left: 380,
+        behavior: "smooth"
+      });
     });
 
     // FAQ accordion
@@ -1862,12 +1879,12 @@
 
 
   <script>
-
-    (function () {
+    (function() {
       const $ = (q, el = document) => el.querySelector(q);
       const $$ = (q, el = document) => Array.from(el.querySelectorAll(q));
 
-      const y = $('#year'); if (y) y.textContent = new Date().getFullYear();
+      const y = $('#year');
+      if (y) y.textContent = new Date().getFullYear();
 
       const burger = $('#burger');
       const menu = $('#mobileMenu');
@@ -1892,7 +1909,9 @@
             io.unobserve(e.target);
           }
         });
-      }, { threshold: 0.12 });
+      }, {
+        threshold: 0.12
+      });
       $$('.reveal').forEach(el => io.observe(el));
 
       const form = $('#leadForm');
@@ -1903,7 +1922,9 @@
         toast.hidden = false;
         toast.className = 'toast ' + (ok ? 'ok' : 'err');
         toast.textContent = msg;
-        setTimeout(() => { toast.hidden = true; }, 4500);
+        setTimeout(() => {
+          toast.hidden = true;
+        }, 4500);
       }
       const cleanDigits = (s) => (s || '').replace(/\D+/g, '');
 
@@ -1915,17 +1936,24 @@
           const phone = cleanDigits((fd.get('phone') || '').toString());
           const state = (fd.get('state') || '').toString().trim();
 
-          if (!name || name.length < 2) { showToast('Please enter student name.', false); return; }
-          if (phone.length !== 10) { showToast('Please enter a valid 10-digit mobile number.', false); return; }
-          if (!state) { showToast('Please select a state preference.', false); return; }
+          if (!name || name.length < 2) {
+            showToast('Please enter student name.', false);
+            return;
+          }
+          if (phone.length !== 10) {
+            showToast('Please enter a valid 10-digit mobile number.', false);
+            return;
+          }
+          if (!state) {
+            showToast('Please select a state preference.', false);
+            return;
+          }
 
           showToast('✅ Thanks! Our counsellor will contact you shortly.', true);
           form.reset();
         });
       }
     })();
-
-
   </script>
 
   <script>
@@ -1992,7 +2020,7 @@
 
 
   <script>
-    (function () {
+    (function() {
       // 1. Full Data Mapping
       const districtData = {
         "West Bengal": ["Kolkata", "Hooghly", "Howrah", "North 24 Parganas", "South 24 Parganas", "Paschim Medinipur", "Purba Medinipur", "Nadia", "Murshidabad"],
@@ -2024,7 +2052,7 @@
       const citySel = document.getElementById('citySelect');
 
       // 3. State to District Change Event
-      stateSel.addEventListener('change', function () {
+      stateSel.addEventListener('change', function() {
         const selectedState = this.value;
 
         // Reset District and City dropdowns
@@ -2042,7 +2070,7 @@
       });
 
       // 4. District to City Change Event
-      distSel.addEventListener('change', function () {
+      distSel.addEventListener('change', function() {
         const selectedDist = this.value;
 
         // Reset City dropdown
@@ -2161,14 +2189,14 @@
       document.getElementById("edModal").classList.remove("show");
     }
 
-    window.onclick = function (event) {
+    window.onclick = function(event) {
       let modal = document.getElementById("enquiryModal");
       if (event.target == modal) {
         modal.style.display = "none";
       }
     }
 
-    window.onclick = function (event) {
+    window.onclick = function(event) {
       let modal = document.getElementById("enquiryModal");
 
       if (event.target == modal) {
@@ -2177,7 +2205,7 @@
     }
   </script>
   <script>
-    document.addEventListener("DOMContentLoaded", function () {
+    document.addEventListener("DOMContentLoaded", function() {
 
       const districtData = {
         "West Bengal": ["Kolkata", "Hooghly", "Howrah", "North 24 Parganas", "South 24 Parganas", "Paschim Medinipur", "Purba Medinipur", "Nadia", "Murshidabad"],
@@ -2208,7 +2236,7 @@
         const citySel = group.querySelector(".ed-city");
 
 
-        stateSel.addEventListener("change", function () {
+        stateSel.addEventListener("change", function() {
 
           const state = this.value;
 
@@ -2232,7 +2260,7 @@
         });
 
 
-        districtSel.addEventListener("change", function () {
+        districtSel.addEventListener("change", function() {
 
           const district = this.value;
 
@@ -2250,8 +2278,7 @@
 
             });
 
-          }
-          else if (district) {
+          } else if (district) {
 
             const opt = document.createElement("option");
             opt.value = district;
@@ -2267,6 +2294,9 @@
 
     });
   </script>
+  <script src="js/about.js"></script>
+  <script src="js/faq.js"></script>
+  <script src="js/hero.js"></script>
 </body>
 
 </html>

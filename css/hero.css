@@ -1,0 +1,60 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 600px;
+  background-color: #0b1220; /* Dark fallback */
+}
+
+.hero__slider {
+  position: absolute;
+  inset: 0;
+  z-index: 0; /* Sit behind content */
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1000ms ease-in-out;
+}
+
+/* Ensure images have the dark overlay built-in */
+.slide-1 { background-image: linear-gradient(90deg, rgba(11, 18, 32, .8), rgba(11, 18, 32, .2)), url('../assets/banner1.png'); }
+.slide-2 { background-image: linear-gradient(90deg, rgba(11, 18, 32, .8), rgba(11, 18, 32, .2)), url('../assets/banner2.png'); }
+.slide-3 { background-image: linear-gradient(90deg, rgba(11, 18, 32, .8), rgba(11, 18, 32, .2)), url('../assets/banner3.png'); }
+.slide-4 { background-image: linear-gradient(90deg, rgba(11, 18, 32, .8), rgba(11, 18, 32, .2)), url('../assets/banner4.png'); }
+
+/* The trigger class */
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 10; /* Ensure content is ALWAYS on top */
+}
+
+#slidingTitle {
+  transition: opacity 0.5s ease-in-out;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap; /* Allows wrapping on very small mobile screens */
+  align-items: center;
+}
+
+#exploreBtn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+#exploreBtn:hover {
+  background: #fff;
+  color: #0b1220;
+}
