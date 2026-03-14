@@ -3,42 +3,43 @@
 
 <head>
   <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Title -->
-<title>EDUTECH Admission Experts | Medical & Engineering College Admission Guidance</title>
+  <!-- Title -->
+  <title>EDUTECH Admission Experts | Medical & Engineering College Admission Guidance</title>
 
-<!-- SEO Meta -->
-<meta name="description"
-content="EDUTECH Admission Experts provides professional guidance for Engineering, Medical and other professional college admissions across India. Get expert counselling, college selection support and secure your future.">
+  <!-- SEO Meta -->
+  <meta name="description"
+    content="EDUTECH Admission Experts provides professional guidance for Engineering, Medical and other professional college admissions across India. Get expert counselling, college selection support and secure your future.">
 
-<meta name="keywords"
-content="college admission consultancy, engineering admission, medical admission, MBBS admission, BTech admission guidance, career counselling after 12th, admission experts India, EDUTECH admission experts">
+  <meta name="keywords"
+    content="college admission consultancy, engineering admission, medical admission, MBBS admission, BTech admission guidance, career counselling after 12th, admission experts India, EDUTECH admission experts">
 
-<meta name="author" content="EDUTECH Admission Experts">
-<meta name="robots" content="index, follow">
+  <meta name="author" content="EDUTECH Admission Experts">
+  <meta name="robots" content="index, follow">
 
-<!-- Open Graph (for Facebook / WhatsApp sharing) -->
-<meta property="og:title" content="EDUTECH Admission Experts | College Admission Guidance">
-<meta property="og:description"
-content="Get expert guidance for Engineering, Medical and professional course admissions across India with EDUTECH Admission Experts.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://eduadmin.ind.in">
+  <!-- Open Graph (for Facebook / WhatsApp sharing) -->
+  <meta property="og:title" content="EDUTECH Admission Experts | College Admission Guidance">
+  <meta property="og:description"
+    content="Get expert guidance for Engineering, Medical and professional course admissions across India with EDUTECH Admission Experts.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eduadmin.ind.in">
 
-<!-- Twitter Meta -->
-<meta name="twitter:title" content="EDUTECH Admission Experts">
-<meta name="twitter:description"
-content="Expert counselling and guidance for Engineering, Medical and professional college admissions across India.">
-<meta name="twitter:card" content="summary">
+  <!-- Twitter Meta -->
+  <meta name="twitter:title" content="EDUTECH Admission Experts">
+  <meta name="twitter:description"
+    content="Expert counselling and guidance for Engineering, Medical and professional college admissions across India.">
+  <meta name="twitter:card" content="summary">
 
-<!-- FAVICONS ICON -->
-	<link rel="shortcut icon" type="image/x-icon" href="assets/EDU-LOGO.jpeg">
+  <!-- FAVICONS ICON -->
+  <link rel="shortcut icon" type="image/x-icon" href="assets/EDU-LOGO.jpeg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap"
     rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
   <link rel="stylesheet" href="css/owl.carousel.css">
@@ -55,6 +56,7 @@ content="Expert counselling and guidance for Engineering, Medical and profession
   <link rel="stylesheet" href="css/faq.css">
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/gallery.css">
+  <link rel="stylesheet" href="css/enquirymodal.css">
 
 
   <style>
@@ -109,7 +111,8 @@ content="Expert counselling and guidance for Engineering, Medical and profession
       </nav>
 
       <div class="header__cta">
-        <a class="btn btn--primary ap_btn" href="#apply" style="padding: 12px 40px;">Enquiry Now</a>
+        <button class="btn btn--primary ap_btn" style="padding: 12px 40px; type=" submit"
+          onclick="openEnquiryModal()">Enquiry now</button>
       </div>
 
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
@@ -126,7 +129,10 @@ content="Expert counselling and guidance for Engineering, Medical and profession
           <a href="construction.php" class="mobile__link">Course</a>
           <a href="construction.php" class="mobile__link">Blog</a>
           <a href="construction.php" class="mobile__link">Gallery</a>
-          <a class="mobile__cta btn btn--primary" href="construction.php">Apply Now</a>
+          <!-- Enquiry Button -->
+          <button class="mobile__cta btn btn--primary mobile-enquiry" onclick="openEnquiryModal()">
+            Enquiry Now
+          </button>
         </div>
 
       </div>
@@ -212,11 +218,6 @@ content="Expert counselling and guidance for Engineering, Medical and profession
             </label>
 
             <button class="btn btn--primary btn--full" type="submit">Submit</button>
-
-            <!-- <div class="form__foot">
-              <div class="mini"><a href="tel:+919438850101">📞 +91 9438850101</a></div>
-              <div class="mini"><a href="mailto:edutechadmissionexperts@gmail.com">✉️ Email</a></div>
-            </div> -->
           </form>
           <div class="toast" id="toast" role="status" aria-live="polite" hidden=""></div>
         </aside>
@@ -648,7 +649,7 @@ content="Expert counselling and guidance for Engineering, Medical and profession
         <div class="trust-badges">
 
           <div class="badge">
-            <strong>Since 2023</strong>
+            <strong>Since 2009</strong>
             <span>Admission Guidance Experience</span>
           </div>
 
@@ -663,7 +664,7 @@ content="Expert counselling and guidance for Engineering, Medical and profession
           </div>
 
           <div class="badge">
-            <strong>End-to-End</strong>
+            <strong>One-to-one</strong>
             <span>Counselling to Enrollment</span>
           </div>
 
@@ -1477,59 +1478,59 @@ content="Expert counselling and guidance for Engineering, Medical and profession
       <div class="container">
         <div class="center reveal">
           <h2 class="sectionTitle">Our Gallery</h2>
-    
+
         </div>
 
-       <div class="container">
-            <div class="row">
+        <div class="container">
+          <div class="row">
 
-              <div class="uxg-container-all">
+            <div class="uxg-container-all">
 
-                <div class="uxg-container">
-                  <img src="https://bit.ly/2PvlS8Z" alt>
-                  <span class="uxg-title">Lorem ipsum dolor</span>
-                  <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
-                    penatibus non lectus</span>
-                </div>
-
-                <div class="uxg-container">
-                  <img src="https://bit.ly/2PvlS8Z" alt>
-                  <span class="uxg-title">Lorem ipsum dolor</span>
-                  <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
-                    penatibus non lectus</span>
-                </div>
-
-                <div class="uxg-container">
-                  <img src="https://bit.ly/2KbUszm" alt>
-                  <span class="uxg-title">Lorem ipsum dolor</span>
-                  <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
-                    penatibus non lectus</span>
-                </div>
-
-                <div class="uxg-container">
-                  <img src="https://bit.ly/2FnhYul" alt>
-                  <span class="uxg-title">Lorem ipsum dolor</span>
-                  <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
-                    penatibus non lectus</span>
-                </div>
-
-                <div class="uxg-container">
-                  <img src="https://bit.ly/2FznWrU" alt>
-                  <span class="uxg-title">Lorem ipsum dolor</span>
-                  <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
-                    penatibus non lectus</span>
-                </div>
-
-                <div class="uxg-container">
-                  <img src="https://bit.ly/2zd3HLf" alt>
-                  <span class="uxg-title">Lorem ipsum dolor</span>
-                  <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
-                    penatibus non lectus</span>
-                </div>
-
+              <div class="uxg-container">
+                <img src="https://bit.ly/2PvlS8Z" alt>
+                <span class="uxg-title">Lorem ipsum dolor</span>
+                <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
+                  penatibus non lectus</span>
               </div>
+
+              <div class="uxg-container">
+                <img src="https://bit.ly/2PvlS8Z" alt>
+                <span class="uxg-title">Lorem ipsum dolor</span>
+                <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
+                  penatibus non lectus</span>
+              </div>
+
+              <div class="uxg-container">
+                <img src="https://bit.ly/2KbUszm" alt>
+                <span class="uxg-title">Lorem ipsum dolor</span>
+                <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
+                  penatibus non lectus</span>
+              </div>
+
+              <div class="uxg-container">
+                <img src="https://bit.ly/2FnhYul" alt>
+                <span class="uxg-title">Lorem ipsum dolor</span>
+                <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
+                  penatibus non lectus</span>
+              </div>
+
+              <div class="uxg-container">
+                <img src="https://bit.ly/2FznWrU" alt>
+                <span class="uxg-title">Lorem ipsum dolor</span>
+                <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
+                  penatibus non lectus</span>
+              </div>
+
+              <div class="uxg-container">
+                <img src="https://bit.ly/2zd3HLf" alt>
+                <span class="uxg-title">Lorem ipsum dolor</span>
+                <span class="uxg-text">Morbi diam viverra mattis sociis magna, habitasse
+                  penatibus non lectus</span>
+              </div>
+
             </div>
           </div>
+        </div>
 
       </div>
     </section>
@@ -1702,14 +1703,14 @@ content="Expert counselling and guidance for Engineering, Medical and profession
 
             <div class="eduf-contact">
 
-              
+
               <p><i class="fa fa-phone"></i> <a href="tel:+919438850101">+91 9438850101</a></p>
               <p><i class="fa fa-phone"></i> <a href="tel:+91 8637274841">+91 8637274841</a></p>
               <p><i class="fa fa-phone"></i> <a href="tel:+91 7205150641">+91 7205150641</a></p>
-              
+
               <p>
-              <i class="fa fa-envelope"></i>
-              <a href="mailto:edutechadmissionexperts@gmail.com">edutechadmissionexperts@gmail.com</a>
+                <i class="fa fa-envelope"></i>
+                <a href="mailto:edutechadmissionexperts@gmail.com">edutechadmissionexperts@gmail.com</a>
               </p>
 
             </div>
@@ -2066,6 +2067,206 @@ content="Expert counselling and guidance for Engineering, Medical and profession
   </script>
   <script src="js/about.js"></script>
   <script src="js/faq.js"></script>
+
+  <!-- Enquiry Modal -->
+  <div id="edModal" class="ed-modal">
+
+    <div class="ed-modal-box">
+
+      <span class="ed-close" onclick="closeEnquiryModal()">&times;</span>
+
+      <!-- LEFT SIDE -->
+      <div class="ed-left">
+
+        <h3 class="ed-badge">⭐ Priority Consultation</h3>
+        <h2 class="ed-title">Ready to Start Your <span>Future?</span></h2>
+
+        <p class="ed-desc">
+          Fill out the form to connect with our expert team and receive a
+          personalized academic roadmap.
+        </p>
+
+        <div class="ed-contact">
+          <p>📞 +91 9438850101</p>
+          <p>✉ edutechadmissionexperts<br>@gmail.com</p>
+          <p>📍 HIG-141 K6 (A), 1st Floor Kalinga Nagar,
+            PIN - 751019 <br>Bhubaneswar, Odisha</p>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE FORM -->
+      <div class="ed-right">
+
+        <h2 class="ed-form-title">Admission Inquiry Form</h2>
+
+        <form id="leadForm" class="ed-form" novalidate>
+
+          <label class="ed-label">
+            <span>Student Name</span>
+            <input class="ed-input" name="name" type="text" placeholder="Enter student name" required>
+          </label>
+
+          <label class="ed-label">
+            <span>Phone Number</span>
+            <input class="ed-input" name="phone" type="tel" placeholder="10-digit mobile" inputmode="numeric" required>
+          </label>
+
+          <label class="ed-label">
+            <span>Location Preference (State / District / City)</span>
+
+            <div class="ed-select-group">
+
+              <select class="ed-state" name="state" required>
+                <option value="">State</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Odisha">Odisha</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Maharashtra">Maharashtra</option>
+              </select>
+
+              <select class="ed-district" name="district" required>
+                <option value="">District</option>
+              </select>
+
+              <select class="ed-city" name="city" required>
+                <option value="">City</option>
+              </select>
+
+            </div>
+          </label>
+
+          <label class="ed-label">
+            <span>Message (Optional)</span>
+            <input class="ed-input" name="msg" type="text" placeholder="Budget / College preference">
+          </label>
+
+          <button class="ed-submit-btn" type="submit">Submit</button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+  <!-- Modal js -->
+  <script>
+    function openEnquiryModal() {
+      document.getElementById("edModal").classList.add("show");
+    }
+
+    function closeEnquiryModal() {
+      document.getElementById("edModal").classList.remove("show");
+    }
+
+    window.onclick = function (event) {
+      let modal = document.getElementById("enquiryModal");
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+
+    window.onclick = function (event) {
+      let modal = document.getElementById("enquiryModal");
+
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const districtData = {
+        "West Bengal": ["Kolkata", "Hooghly", "Howrah", "North 24 Parganas", "South 24 Parganas", "Paschim Medinipur", "Purba Medinipur", "Nadia", "Murshidabad"],
+        "Tamil Nadu": ["Chennai", "Coimbatore", "Madurai", "Vellore", "Kanchipuram", "Salem", "Tiruchirappalli"],
+        "Karnataka": ["Bengaluru Urban", "Bengaluru Rural", "Mysuru", "Dakshina Kannada", "Udupi", "Dharwad"],
+        "Odisha": ["Khordha", "Cuttack", "Ganjam", "Sambalpur", "Balasore", "Puri", "Sundargarh"],
+        "Maharashtra": ["Mumbai City", "Mumbai Suburban", "Pune", "Nagpur", "Nashik", "Thane", "Aurangabad"]
+      };
+
+      const cityData = {
+        "Kolkata": ["Salt Lake", "New Town", "Tollygunge", "Park Street", "Dum Dum"],
+        "Hooghly": ["Chinsurah", "Chandannagar", "Serampore", "Bandel"],
+        "Khordha": ["Bhubaneswar", "Jatni", "Khordha Town"],
+        "Cuttack": ["Cuttack City", "Choudwar", "Athagarh"],
+        "Bengaluru Urban": ["Whitefield", "Electronic City", "Koramangala", "Indiranagar"],
+        "Mysuru": ["Mysuru City", "Hunsur", "Nanjangud"],
+        "Chennai": ["Adyar", "T. Nagar", "Velachery", "Anna Nagar"],
+        "Pune": ["Shivajinagar", "Kothrud", "Hingewadi", "Hadapsar"]
+      };
+
+
+      /* LOOP THROUGH EACH LOCATION GROUP */
+
+      document.querySelectorAll(".ed-select-group").forEach(group => {
+
+        const stateSel = group.querySelector(".ed-state");
+        const districtSel = group.querySelector(".ed-district");
+        const citySel = group.querySelector(".ed-city");
+
+
+        stateSel.addEventListener("change", function () {
+
+          const state = this.value;
+
+          districtSel.innerHTML = '<option value="">District</option>';
+          citySel.innerHTML = '<option value="">City</option>';
+
+          if (districtData[state]) {
+
+            districtData[state].forEach(district => {
+
+              const opt = document.createElement("option");
+              opt.value = district;
+              opt.textContent = district;
+
+              districtSel.appendChild(opt);
+
+            });
+
+          }
+
+        });
+
+
+        districtSel.addEventListener("change", function () {
+
+          const district = this.value;
+
+          citySel.innerHTML = '<option value="">City</option>';
+
+          if (cityData[district]) {
+
+            cityData[district].forEach(city => {
+
+              const opt = document.createElement("option");
+              opt.value = city;
+              opt.textContent = city;
+
+              citySel.appendChild(opt);
+
+            });
+
+          }
+          else if (district) {
+
+            const opt = document.createElement("option");
+            opt.value = district;
+            opt.textContent = district + " City";
+
+            citySel.appendChild(opt);
+
+          }
+
+        });
+
+      });
+
+    });
+  </script>
 </body>
 
 </html>
