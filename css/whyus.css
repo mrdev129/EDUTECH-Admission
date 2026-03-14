@@ -1,0 +1,135 @@
+:root {
+    --bg-light: #f9fafb;
+    --card-bg: #ffffff;
+    --accent-blue: #2563eb;
+    --text-dark: #111827;
+    --text-muted: #4b5563;
+    --glow-color: rgba(37, 99, 235, 0.15);
+    --border-light: #e5e7eb;
+}
+
+:root {
+    /* Defining the colors from your image */
+    --edu-red-top: #ff0000;
+    --edu-red-bottom: #8b0000;
+    --tech-green-top: #4db300;
+    --tech-green-bottom: #004d00;
+}
+
+.uxfeat-highlight {
+    /* This creates the vertical gradient effect */
+    background: linear-gradient(to bottom, var(--edu-red-top), var(--edu-red-bottom));
+    
+    /* This clips the background to the shape of the letters */
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    /* This makes the actual text color transparent so the gradient shows through */
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    
+    font-weight: 800; /* Bold looks best for gradients */
+    display: inline-block;
+}
+
+/* If you want the specific Green for the "TECH" part like the logo: */
+.tech-part {
+    background: linear-gradient(to bottom, var(--tech-green-top), var(--tech-green-bottom));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.uxfeat-section {
+    max-width: 1200px;
+    width: 100%;
+    text-align: center;
+}
+
+.uxfeat-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 60px;
+    letter-spacing: -0.025em;
+    color: var(--text-dark);
+}
+
+.uxfeat-highlight {
+    color: var(--accent-blue);
+}
+
+.uxfeat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.uxfeat-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    padding: 10px 30px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.uxfeat-card:hover {
+    border-color: var(--accent-blue);
+    box-shadow: 0 20px 25px -5px var(--glow-color), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    transform: translateY(-10px);
+}
+
+.uxfeat-icon-wrapper {
+    background: #f3f4f6;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    transition: background 0.3s ease;
+}
+
+.uxfeat-card:hover .uxfeat-icon-wrapper {
+    background: #eff6ff;
+}
+
+.uxfeat-icon-wrapper img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.uxfeat-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.uxfeat-card p {
+    color: var(--text-muted);
+    line-height: 1.2;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+@media (max-width: 1024px) {
+    .uxfeat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .uxfeat-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxfeat-title {
+        font-size: 2rem;
+    }
+}

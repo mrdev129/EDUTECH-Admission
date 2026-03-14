@@ -1,0 +1,616 @@
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\css\all.min.css
+Content Type: text/css
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-brands-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-brands-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-regular-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-regular-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-solid-900.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-solid-900.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-v4compatibility.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-v4compatibility.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-v4compatibility.woff2
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\ajax\libs\font-awesome\6.5.0\webfonts\fa-v4compatibility.woff2
+Content Type: application/octet-stream
+
+Uri: https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css2-1
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\playfairdisplay\v40\nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\playfairdisplay\v40\nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7V1s.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\poppins\v24\pxiByp8kv8JHgFVrLCz7V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8V1s.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\poppins\v24\pxiByp8kv8JHgFVrLDz8V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6V1s.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\poppins\v24\pxiByp8kv8JHgFVrLEj6V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9V1s.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\poppins\v24\pxiByp8kv8JHgFVrLGT9V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrFJA.ttf
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\s\poppins\v24\pxiEyp8kv8JHgFVrFJA.ttf
+Content Type: font/ttf
+
+Uri: https://thecollegeadmission.com/
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\index.htm
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/about.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\about.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/assets/banner.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\assets\banner.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/assets/footer.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\assets\footer.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/assets/icon-branch.svg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\assets\icon-branch.svg
+Content Type: image/svg+xml
+
+Uri: https://thecollegeadmission.com/assets/icon-checklist.svg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\assets\icon-checklist.svg
+Content Type: image/svg+xml
+
+Uri: https://thecollegeadmission.com/assets/icon-docs.svg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\assets\icon-docs.svg
+Content Type: image/svg+xml
+
+Uri: https://thecollegeadmission.com/assets/icon-fast.svg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\assets\icon-fast.svg
+Content Type: image/svg+xml
+
+Uri: https://thecollegeadmission.com/css/bootstrap.min.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/font-awesome.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\font-awesome.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/header.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\header.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/indexheader.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\indexheader.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/owl.carousel.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\owl.carousel.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/owl.theme.default.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\owl.theme.default.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/responsive.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\responsive.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/style.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\style.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/css/stylenew.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\css\stylenew.css
+Content Type: text/css
+
+Uri: https://thecollegeadmission.com/engineering_college.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\engineering_college.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/fonts/fontawesome-webfont.eot?
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\fonts\fontawesome-webfont-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thecollegeadmission.com/fonts/fontawesome-webfont.eot?v=4.7.0
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\fonts\fontawesome-webfont.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thecollegeadmission.com/fonts/fontawesome-webfont.svg?v=4.7.0
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\fonts\fontawesome-webfont.svg
+Content Type: image/svg+xml
+
+Uri: https://thecollegeadmission.com/fonts/fontawesome-webfont.ttf?v=4.7.0
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\fonts\fontawesome-webfont.ttf
+Content Type: application/octet-stream
+
+Uri: https://thecollegeadmission.com/fonts/fontawesome-webfont.woff2?v=4.7.0
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\fonts\fontawesome-webfont.woff2
+Content Type: font/x-woff2
+
+Uri: https://thecollegeadmission.com/fonts/fontawesome-webfont.woff?v=4.7.0
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\fonts\fontawesome-webfont.woff
+Content Type: font/x-woff
+
+Uri: https://thecollegeadmission.com/images/aeropspace-scaled.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\aeropspace-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/Aerospace-Banner-Dowse.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\Aerospace-Banner-Dowse.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/automobile_banner.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\automobile_banner.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/chemical.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\chemical.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/Chemistry-research-149-1-scaled.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\Chemistry-research-149-1-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_logo.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_logo.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/college_logo2.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_logo2.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/college_logo3.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_logo3.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/college_logo4.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_logo4.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/college_slider/engineering_college_1.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\engineering_college_1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/engineering_college_2.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\engineering_college_2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/engineering_college_3.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\engineering_college_3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/engineering_college_4.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\engineering_college_4.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/engineering_college_5.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\engineering_college_5.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/management_college_1.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\management_college_1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/management_college_2.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\management_college_2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/management_college_3.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\management_college_3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/management_college_4.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\management_college_4.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/management_college_5.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\management_college_5.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/medical_college_1.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\medical_college_1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/medical_college_2.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\medical_college_2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/medical_college_3.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\medical_college_3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/medical_college_4.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\medical_college_4.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/medical_college_5.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\medical_college_5.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/nursing_college_1.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\nursing_college_1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/nursing_college_2.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\nursing_college_2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/nursing_college_3.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\nursing_college_3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/college_slider/nursing_college_4.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\college_slider\nursing_college_4.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/department-of-bio-medical-engineering.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\department-of-bio-medical-engineering.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/deparment_center/department-of-bio-technology.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\department-of-bio-technology.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/deparment_center/department-of-chemical-engineering-.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\department-of-chemical-engineering-.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-000.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-000.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-009.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-009.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-012.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-012.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-017.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-017.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-018.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-018.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-022.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-022.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-023.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-023.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-024.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-024.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-025.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-025.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-026.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-026.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-027.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-027.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-029-1.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-029-1.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-031.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-031.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-032.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-032.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-043.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-043.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-045.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-045.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-046.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-046.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-047.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-047.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/deparment_center/image-049.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\deparment_center\image-049.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/department-of-bio-medical-engineering.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\department-of-bio-medical-engineering.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/department-of-bio-technology.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\department-of-bio-technology.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/Department-of-Electronics-and-Instrumentation-Engineering-scaled.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\Department-of-Electronics-and-Instrumentation-Engineering-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/Department-of-Mathematics.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\Department-of-Mathematics.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/eligibility_02.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\eligibility_02.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/ezgif-3-f7b626d2e2-1536x698.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\ezgif-3-f7b626d2e2-1536x698.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/genetic-thumbnail-scaled.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\genetic-thumbnail-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/icon/icon -1.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\icon\icon -1.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/icon/icon-3.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\icon\icon-3.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/icon/icon-4.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\icon\icon-4.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/image-000.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-000.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-021.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-021.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-024.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-024.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-025.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-025.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-027.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-027.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-035.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-035.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-045.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-045.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-046.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-046.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/image-049.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\image-049.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/Lab-photo-1-resized-scaled.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\Lab-photo-1-resized-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/management_logo/Amity_University_logo.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\management_logo\Amity_University_logo.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/management_logo/dayananda.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\management_logo\dayananda.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/management_logo/ramaiah.webp
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\management_logo\ramaiah.webp
+Content Type: image/webp
+
+Uri: https://thecollegeadmission.com/images/management_logo/rv.jfif
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\management_logo\rv.jfif
+Content Type: image/pjpeg
+
+Uri: https://thecollegeadmission.com/images/management_logo/symbiosis.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\management_logo\symbiosis.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/medical_logo/ACS.webp
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\medical_logo\ACS.webp
+Content Type: image/webp
+
+Uri: https://thecollegeadmission.com/images/medical_logo/akash.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\medical_logo\akash.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/medical_logo/gouri.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\medical_logo\gouri.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/medical_logo/jagannath.jfif
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\medical_logo\jagannath.jfif
+Content Type: image/pjpeg
+
+Uri: https://thecollegeadmission.com/images/medical_logo/lakshmi.jfif
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\medical_logo\lakshmi.jfif
+Content Type: image/pjpeg
+
+Uri: https://thecollegeadmission.com/images/nursing_logo/mvj.jfif
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\nursing_logo\mvj.jfif
+Content Type: image/pjpeg
+
+Uri: https://thecollegeadmission.com/images/nursing_logo/neotia.jfif
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\nursing_logo\neotia.jfif
+Content Type: image/pjpeg
+
+Uri: https://thecollegeadmission.com/images/nursing_logo/shushruti.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\nursing_logo\shushruti.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/nursing_logo/vydehi.jfif
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\nursing_logo\vydehi.jfif
+Content Type: image/pjpeg
+
+Uri: https://thecollegeadmission.com/images/pngwing.com_.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\pngwing.com_.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/srm.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\srm.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/srm_jee_banner.jpeg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\srm_jee_banner.jpeg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/tab_img3.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\tab_img3.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/tech_park.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\tech_park.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/images/top_banner.png
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\top_banner.png
+Content Type: image/png
+
+Uri: https://thecollegeadmission.com/images/umberto-jXd2FSvcRr8-unsplash.jpg
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\images\umberto-jXd2FSvcRr8-unsplash.jpg
+Content Type: image/jpeg
+
+Uri: https://thecollegeadmission.com/index.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\index.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/js/bootstrap.bundle.min.js
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\js\bootstrap.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://thecollegeadmission.com/js/custom.js
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\js\custom.js
+Content Type: application/javascript
+
+Uri: https://thecollegeadmission.com/js/jquery.min.js
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\js\jquery.min.js
+Content Type: application/javascript
+
+Uri: https://thecollegeadmission.com/js/owl.carousel.js
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\js\owl.carousel.js
+Content Type: application/javascript
+
+Uri: https://thecollegeadmission.com/js/owl.carousel.min.js
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\js\owl.carousel.min.js
+Content Type: application/javascript
+
+Uri: https://thecollegeadmission.com/js/section.js
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\js\section.js
+Content Type: application/javascript
+
+Uri: https://thecollegeadmission.com/management_college.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\management_college.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/medical_college.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\medical_college.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/nursing_college.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\nursing_college.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/privacy-policy.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\privacy-policy.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/srmjee.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\srmjee.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/srmnew.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\srmnew.html
+Content Type: text/html
+
+Uri: https://thecollegeadmission.com/term.html
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\term.html
+Content Type: text/html
+
+Uri: https://unpkg.com/aos@2.3.1/dist/aos.css
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\aos@2.3.1\dist\aos.css
+Content Type: text/css
+
+Uri: https://unpkg.com/aos@2.3.1/dist/aos.js
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\aos@2.3.1\dist\aos.js
+Content Type: text/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=AW-17962509757
+File Name: C:\Downloaded Web Sites\thecollegeadmission.com\gtag\js
+Content Type: application/javascript
+

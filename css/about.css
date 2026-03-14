@@ -1,0 +1,417 @@
+/* UPDATED LAYOUT 70 / 30 */
+
+
+.custom-layout{
+display:flex;
+gap:30px;
+align-items:flex-start;
+}
+
+.left-panel{
+flex:0 0 70%;
+max-width:70%;
+}
+
+.right-panel{
+flex:0 0 30%;
+max-width:30%;
+}
+
+
+/* ============================= */
+/* ACCORDION */
+/* ============================= */
+
+.accordion-box{
+background:#fff;
+border-radius:8px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+overflow:hidden;
+}
+
+.acc-item{
+border-bottom:1px solid #eee;
+}
+
+.acc-header{
+display:flex;
+justify-content:space-between;
+padding:18px 20px;
+cursor:pointer;
+background:#f7f7f7;
+font-weight:600;
+transition:0.3s;
+}
+
+.acc-item.active .acc-header{
+background:#1b365d;
+color:#fff;
+}
+
+/* ACCORDION CONTENT */
+
+.acc-content{
+height:0;
+overflow:hidden;
+transition:height .4s ease;
+background:#fafafa;
+}
+
+/* PARAGRAPH JUSTIFIED */
+
+.content-inner p{
+margin:0;
+font-size:14px;
+line-height:1.7;
+color:#555;
+text-align:justify;
+}
+
+.acc-item.active .acc-content{
+max-height:1000px;
+}
+
+.content-inner{
+display:flex;
+gap:15px;
+padding:20px;
+align-items:center;
+}
+
+.content-inner img{
+width:120px;
+border-radius:4px;
+}
+
+
+/* ============================= */
+/* NOTICE / UPDATE BOX */
+/* ============================= */
+
+.updates-box{
+background:#fff;
+border-radius:8px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+padding:20px;
+}
+
+.sub-title{
+font-size:16px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+
+/* ============================= */
+/* TAB BUTTONS */
+/* ============================= */
+
+.updates-tabs{
+display:flex;
+border-bottom:1px solid #ddd;
+margin-bottom:10px;
+}
+
+.tab-btn{
+flex:1;
+padding:10px;
+border:none;
+background:#f3f3f3;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+.tab-btn.active{
+background:#1b365d;
+color:#fff;
+}
+
+
+/* ============================= */
+/* TAB CONTENT */
+/* ============================= */
+
+.tab-content{
+display:none;
+}
+
+.tab-content.active{
+display:block;
+}
+
+
+/* ============================= */
+/* SCROLL AREA */
+/* ============================= */
+
+.scroll-wrapper{
+position:relative;
+}
+
+.scroll-box{
+height:300px;
+overflow-y:auto;
+scroll-behavior:smooth;
+}
+
+
+/* ============================= */
+/* SCROLLBAR */
+/* ============================= */
+
+.scroll-box::-webkit-scrollbar{
+width:5px;
+}
+
+.scroll-box::-webkit-scrollbar-thumb{
+background:#1b365d;
+border-radius:4px;
+}
+
+.scroll-box::-webkit-scrollbar-track{
+background:#eee;
+}
+
+
+/* ============================= */
+/* PROGRESS BAR */
+/* ============================= */
+
+.scroll-progress{
+position:absolute;
+right:0;
+top:0;
+width:4px;
+height:100%;
+background:#eee;
+}
+
+.scroll-progress .bar{
+width:100%;
+height:0%;
+background:#1b365d;
+}
+
+
+/* ============================= */
+/* LIST */
+/* ============================= */
+
+.scroll-box ul{
+list-style:none;
+margin:0;
+padding:0;
+}
+
+.scroll-box li{
+padding:10px 5px;
+border-bottom:1px solid #eee;
+}
+
+.scroll-box a{
+display:flex;
+align-items:center;
+gap:10px;
+text-decoration:none;
+color:#333;
+font-size:14px;
+}
+
+
+/* ============================= */
+/* ICONS */
+/* ============================= */
+
+.icon{
+color:#1b365d;
+font-size:14px;
+}
+
+
+/* ============================= */
+/* DATE BADGE */
+/* ============================= */
+
+.date{
+background:#1b365d;
+color:#fff;
+font-size:12px;
+padding:3px 6px;
+border-radius:4px;
+min-width:45px;
+text-align:center;
+}
+
+
+/* ============================= */
+/* VIEW MORE */
+/* ============================= */
+
+.view-more{
+text-align:right;
+margin-top:10px;
+}
+
+.view-more a{
+font-size:13px;
+font-weight:600;
+color:#1b365d;
+text-decoration:none;
+}
+
+.view-more a:hover{
+text-decoration:underline;
+}
+
+
+/* ============================= */
+/* MOBILE RESPONSIVE */
+/* ============================= */
+
+@media (max-width:992px){
+
+.custom-layout{
+flex-direction:column;
+}
+
+.left-panel,
+.right-panel{
+flex:0 0 100%;
+max-width:100%;
+}
+
+}
+
+/* LEFT PANEL */
+
+.left-panel{
+flex:0 0 70%;
+max-width:70%;
+}
+
+
+/* ACCORDION BOX */
+
+.accordion-box{
+background:#fff;
+border-radius:8px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+overflow:hidden;
+}
+
+
+/* EACH TAB */
+
+.acc-item{
+border-bottom:1px solid #eee;
+}
+
+
+/* HEADER */
+
+.acc-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 20px;
+cursor:pointer;
+background:#f7f7f7;
+font-weight:600;
+transition:0.3s;
+}
+
+.acc-header:hover{
+background:#eaeaea;
+}
+
+
+/* ACTIVE TAB */
+
+.acc-item.active .acc-header{
+background:#1b365d;
+color:#fff;
+}
+
+
+/* ACCORDION CONTENT */
+
+.acc-content{
+height:0;
+overflow:hidden;
+transition:height .5s ease;
+background:#fafafa;
+}
+
+/* INNER CONTENT */
+
+.content-inner{
+display:flex;
+gap:20px;
+padding:20px;
+align-items:flex-start;
+}
+
+/* IMAGE */
+
+.content-inner img{
+width:120px;
+border-radius:5px;
+object-fit:cover;
+}
+
+/* PARAGRAPH */
+
+.content-inner p{
+margin:0;
+font-size:14px;
+line-height:1.7;
+color:#555;
+text-align:justify;
+}
+
+
+/* ======================================= */
+/* MOBILE RESPONSIVE EDIT (ONLY 992px & DOWN) */
+/* ======================================= */
+
+@media (max-width:992px) {
+
+    .custom-layout {
+        flex-direction: column;
+    }
+
+    .left-panel,
+    .right-panel {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    /* Hide the image in the about section on mobile */
+    .content-inner img {
+        display: none !important;
+    }
+
+    /* Remove flex gap/layout to let text fill the space */
+    .content-inner {
+        display: block;
+        padding: 15px;
+    }
+
+    /* Ensure text remains justified */
+    .content-inner p {
+        text-align: justify;
+        font-size: 14px;
+        width: 100%;
+    }
+
+    /* Increase max-height so text isn't cut off when narrow */
+    .acc-item.active .acc-content {
+        max-height: 1200px;
+        height: auto;
+    }
+
+    .acc-header {
+        padding: 15px 20px;
+    }
+}
